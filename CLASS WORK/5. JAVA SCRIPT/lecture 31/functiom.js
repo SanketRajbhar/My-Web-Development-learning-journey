@@ -9,9 +9,9 @@ let anu = 54 + 52 + 23;
 // let deliveryCharge = 50;
 // let totalAmount = productPrice - discountAmount + deliveryCharge
 
-function totalMarks(studentName, mathMarks, scienceMarks, sanskritMarks) {
-    console.log(`${studentName } total marks : ` ,mathMarks + scienceMarks + sanskritMarks);
-}
+// function totalMarks(studentName, mathMarks, scienceMarks, sanskritMarks) {
+//     console.log(`${studentName } total marks : ` ,mathMarks + scienceMarks + sanskritMarks);
+// }
 
 
 // totalMarks("Alok", 46, 56, 23)
