@@ -1,7 +1,7 @@
 // Arithmetic operator
 
-// let num1 = 2;
-// let num2 = 4;
+// let num1 = 3;
+// let num2 = 6;
 
 // console.log(num1 + num2);
 // console.log(num1 - num2);
@@ -15,10 +15,10 @@
 
 // let NAME = "sanket"
 // let Name = "rajbhar"
-// let name = "no name"
+// let name = "sanket rajbhar"
 
 
-// let num = 45;
+// let num = 44;
 // num++;  // iska matlab haai 45+1
 // console.log(num);
 // console.log(++num); // 46 → pre increment
@@ -37,6 +37,26 @@
 //     console.log("d grade");
 // } else {
 //     console.log("you are fail");
+// }
+
+// let $marks = 20
+// if ($marks >= 90 ){
+//     console.log("your grade id A+");
+    
+// } else if ($marks >= 80) {
+//     console.log("your grade id A");
+// } else if ($marks >= 60){
+//     console.log("your grade is B");
+    
+// } else if( $marks >= 30){
+//     console.log("your grade is C");
+    
+// } else if ( $marks >= 20){
+//     console.log(" your grade is D");
+    
+// } else {
+//     console.log("your are fail");
+    
 // }
 
 
