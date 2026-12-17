@@ -1,13 +1,13 @@
 // console.log("Hello World");
 // console.log("4 * 5 =", 4 * 5);
 
-// age = 27;
-// name = "nishant"
+// age = 21;
+// Name = "sanket"
 
 // console.log(age);
-// console.log(name)
+// console.log(Name)
 
-// console.log(age, name);
+// console.log(age, Name);
 
 
 // var, let and const
@@ -15,7 +15,9 @@
 
 // var age; // declaration -> box created without value
 // age = 24 // initialization -> box mai value de di
-// var age = 24 // both together declaration and initialization
+// var age = 22 // both together declaration and initialization
+// console.log(age);
+
 
 // var age = 23;
 // console.log(age)
@@ -23,10 +25,10 @@
 // age = 26 // updation allowed
 // console.log(age)
 
-// let name = "nishant";
+// let name = "sanket";
 // console.log(name);
-// // let name = "saini"; // re-declaration not allowed 
-// name = "saini" // updation allowd
+// // let name = "rajbhar"; // re-declaration not allowed 
+// name = "sanket" // updation allowd
 // console.log(name);
 
 
@@ -36,10 +38,10 @@
 // aadharCard = 62546246464; // updation not allowed
 
 // let $price = 5000;
-// let _crazy = "nishant";
+// let _crazy = "sanket";
 // let age = 23;
 
-// let if = "nishant"; // reserved keyword not allowed
+// let if = "sanket"; // reserved keyword not allowed
 
 // let PW = "EARNERS"
 
@@ -47,8 +49,8 @@
 // console.log(PW);
 
 
-// let collegeName = "London Academy"
-// let mobileNumber = 523452354;
+// let collegeName = ",MAHADEVANANDA MAHAVIDYALYA"
+// let mobileNumber = 1243211234;
 // let discount = 56.23; // number
 // console.log(typeof collegeName);
 // console.log(typeof mobileNumber);
@@ -58,11 +60,11 @@
 // console.log(typeof discount);
 
 
-const doubleQuote = "hiiiii dostooo"
-const singleQuote = 'hi my name is nishant'
+// const doubleQuote = "hiiiii dostooo"
+// const singleQuote = 'hi my name is nishant'
 
-const templateLiteral = `Hello dosto
-        Hii Addi`
+// const templateLiteral = `Hello dosto
+        // Hii Addi`
 
 
 // console.log(doubleQuote);
@@ -83,5 +85,5 @@ const templateLiteral = `Hello dosto
 // let products = null ;
 // console.log(typeof products);
 
-let isLoggedIn = true
-console.log(typeof isLoggedIn);
+// let isLoggedIn = true
+// console.log(typeof isLoggedIn);
