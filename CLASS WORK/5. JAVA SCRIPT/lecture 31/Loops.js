@@ -20,17 +20,16 @@
 // 3. do while loops
 
 
-// 1. for loop
+// 1. for loop  
+// yah loop jab tk chalega jab tk ki condition true ho agar condition false ho jaiyega to loop exit ho jayega like i jo 1 hai wo 5 se chota hai to wo age jayega i + 1 hoke print hoga agar 5 ke barabar condition ho jyega to loop exit ho jayega
 
 // for ( initialization ; condition ; updation ) {
-
 //  }
 
 // for (let i = 1; i < 5; i++) {
 //     console.log("hello")
 // }
 
-// yah loop jab tk chalega jab tk ki condition true ho agar condition false ho jaiyega to loop exit ho jayega like i jo 1 hai wo 5 se chota hai to wo age jayega i + 1 hoke print hoga agar 5 ke barabar condition ho jyega to loop exit ho jayega
 
 // let num = 5
 
@@ -38,6 +37,14 @@
 //     console.log(i);
 
 // }
+
+for (i = 1; i <= 10; i++ ) {
+    console.log(5 * i);
+    
+}
+
+
+
 
 
 // 2. while loop (work on condition)
@@ -49,6 +56,9 @@
 // }
 
 
+
+
+
 // 3. do while ( ye agar false bhi hoga to kam se kam ek bar jarur chalega q ki ye codition last me check hota hai)
 
 // let i = 1;
@@ -58,13 +68,4 @@
 //     i++;
 
 // } while (i <= 5)
-
-
-
-
-for (i = 1; i <= 10; i++ ) {
-    console.log(5 * i);
-    
-}
-
 

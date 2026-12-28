@@ -48,16 +48,16 @@ let anu = 54 + 52 + 23;
 
 
 
-function totalMarks(mathMarks, scienceMarks, sanskritMarks) {
-    return mathMarks + scienceMarks + sanskritMarks;
-}
+// function totalMarks(mathMarks, scienceMarks, sanskritMarks) {
+//     return mathMarks + scienceMarks + sanskritMarks;
+// }
 
-function calPercentage(studentName, mathMarks, scienceMarks, sanskritMarks) {
-    let total = totalMarks(mathMarks, scienceMarks, sanskritMarks);
-    let percentage = (total / 300) * 100
-    console.log(`${studentName} percentage : ${percentage}`);
-    return percentage
-}
+// function calPercentage(studentName, mathMarks, scienceMarks, sanskritMarks) {
+//     let total = totalMarks(mathMarks, scienceMarks, sanskritMarks);
+//     let percentage = (total / 300) * 100
+//     console.log(`${studentName} percentage : ${percentage}`);
+//     return percentage
+// }
 
 // let percentage = calPercentage("Alok", 46, 56, 23)
 // console.log(percentage);
@@ -69,16 +69,16 @@ function calPercentage(studentName, mathMarks, scienceMarks, sanskritMarks) {
 // totalMarks("Anu", 54, 52, 23)
 
 // after array class
-let students = [
-    ["Alok", 46, 56, 23],
-    ["Addi", 24, 24, 42],
-    ["Karan", 54, 23, 65],
-    ["Anu", 54, 52, 23]
-]
+// let students = [
+//     ["Alok", 46, 56, 23],
+//     ["Addi", 24, 24, 42],
+//     ["Karan", 54, 23, 65],
+//     ["Anu", 54, 52, 23]
+// ]
 
-for (let i = 0; i < students.length; i++) {
-    calPercentage(students[i][0], students[i][1], students[i][2], students[i][3])
-}
+// for (let i = 0; i < students.length; i++) {
+//     calPercentage(students[i][0], students[i][1], students[i][2], students[i][3])
+// }
 
 
 // fun1()
