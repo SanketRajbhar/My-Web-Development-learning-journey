@@ -1,6 +1,6 @@
 // khud ki banai hui hai 
 
-// function convertTopositiveNumber(num) {
+// function convertTopositiveNumber(num){
 //     return num * -1;
 // }
 // let posiiveNumber = convertTopositiveNumber(-10)
@@ -12,25 +12,31 @@
 // let posiiveNumber2 = Math.abs(-10)  // abs ka matlab absolute (negative ko positive bana deta hai)
 // console.log(posiiveNumber2);
 
-// console.log(Math.PI);
+// let posiiveNumber2 = Math.abs(-19)
+// console.log(posiiveNumber2);
 
+
+// console.log(Math.PI);
 // console.log(Math.pow(2 , 3));
 // console.log(2 ** 3);
 
+
 // console.log(Math.sqrt(16));
+
 
 // console.log(Math.min(2,4,6,7));
 // console.log(Math.max(2,4,6,7));
+
 
 // console.log(Math.round(3.6));   // .5 se jada hoga to 1+ ho jata hai (round ka matlab decimaal ko delete karna )
 // console.log(Math.round(6.2));
 // console.log(Math.round(5.3));
 // console.log(Math.round(1.9));
 // console.log(Math.round(9.7));
-
 // console.log(Math.round(2.63868));
 
-// console.log(Math.ceil(4.2));   // . ke age kuch bhi ho to 1+ kaer lega
+
+// console.log(Math.ceil(4.2));   //   .ke age kuch bhi ho to 1+ kaer lega
 // console.log(Math.floor(5.7));    // jo hai wahi rahega . hata dega
 
 
@@ -42,18 +48,23 @@
 // console.log(result);
 
 
-// min max tak number kaise laye like ludo 
+// min max tak number kaise laye like ludo
 // let min = 1
-// let max = 6 
+// let max = 6
 // let result =  Math.floor(Math.random() * (max - min + 1)) + min
+// console.log(result);
+
+// let min = 11;
+// let max = 61;
+// let result = Math.floor(Math.random() * (max - min + 1) + min)
 // console.log(result);
 
 
 // console.log(Number.isFinite(Infinity));
-// console.log(Number.parseInt("56"));  // sting me bhi number print kara ke dega 
+// console.log(Number.parseInt("56"));  // sting me bhi number print kara ke dega
 // console.log("56");
 
-// // example 
+// // example
 // let num1 = "45"   // backend se aata hai
 // let num2 = "55"   // backend se aata hai
 
@@ -75,16 +86,16 @@
 // console.log(fileName.endsWith(".png"));
 
 // let greet = "hello bhai kya hal chal hello bhai"
-// console.log(greet.replace("hello", "hii"));  // hello ki jaga hii hota hai 1 jaga 
-// console.log(greet.replaceAll("hello", "hii"));  // hello ki jaga hii hota hai all jaga 
+// console.log(greet.replace("hello", "hii"));  // hello ki jaga hii hota hai 1 jaga
+// console.log(greet.replaceAll("hello", "hii"));  // hello ki jaga hii hota hai all jaga
 
 
-// date 
+// date
 
 // console.log(Date.now()); // 1793259091637 aisa aayega unix timestamp hai
 
 // let date = new Date()
-
+// console.log(date);
 // console.log(date.getMonth());
 // console.log(date.getDay());
 // console.log(date.getFullYear());
