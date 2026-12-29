@@ -43,15 +43,23 @@
 
 // nested Array
 
-let userName = [["Sanket", 200], ["Rajbhar", 400], ["my instagram", 300]]
+// let userName = [["Sanket", 200], ["Rajbhar", 400], ["my instagram", 300]]
 
 // let firstUserName = userName[0]
 // console.log(firstUserName[0]);
 
 // console.log(userName[0][0]); // do syntex likhne se better hai ek baar me likh ke acces le lenge
 
-for (let i = 0; i < userName.length; i++) {
-    console.log(userName[i][1]);  // kisi user ka price dekhne ke liye  // par ye wrong tarika hai
-    console.log(userName[i][0]);  // kisi user ka Name dekhne ke liye // par ye wrong tarika hai
-    console.log(userName[i][0], userName[i][1]);  // name + price dono check karne ke liye l
-}
+// for (let i = 0; i < userName.length; i++) {
+//     console.log(userName[i][1]);  // kisi user ka price dekhne ke liye  // par ye wrong tarika hai
+//     console.log(userName[i][0]);  // kisi user ka Name dekhne ke liye // par ye wrong tarika hai
+//     console.log(userName[i][0], userName[i][1]);  // name + price dono check karne ke liye l
+// }
+
+
+// let userName = [["Sanket", 200], ["Rajbhar", 400], ["my instagram", 300]]
+// userName.push("hello")    // clg karne pe end me hello laga dega
+// userName.pop()  // last se delete kar dega jitna value denge utna delete kar dega
+// userName.unshift("hello")  // strat me hello add karta hai
+// userName.shift()  // last se delete karta hai
+// console.log(userName);
