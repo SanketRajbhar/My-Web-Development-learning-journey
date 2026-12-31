@@ -48,7 +48,7 @@
 // let firstUserName = userName[0]
 // console.log(firstUserName[0]);
 
-// console.log(userName[0][0]); // do syntex likhne se better hai ek baar me likh ke acces le lenge
+// console.log(userName[0][0]); // yaha order depend karta hai / do syntex likhne se better hai ek baar me likh ke acces le lenge
 
 // for (let i = 0; i < userName.length; i++) {
 //     console.log(userName[i][1]);  // kisi user ka price dekhne ke liye  // par ye wrong tarika hai
