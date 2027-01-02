@@ -1,4 +1,4 @@
-// Array (oderd collection hai jo non primitive data type hota hai )
+// Array (oderd collection hai jo non premitive data type hota hai )
 
 // problem 
 
@@ -15,7 +15,7 @@
 
 // solution 
 
-// let products = ["sanket", "aayush", "nishant", "sonu", "nandani"] // acces karne ke liye q ki koi bhi chize 0 se suru hota hai isliye 0 laga hai
+// let products = ["sanket", "aayush", "nishant", "sonu", "kumar"] // acces karne ke liye q ki koi bhi chize 0 se suru hota hai isliye 0 laga hai
 // console.log(products);
 // console.log(products[0]);
 // console.log(products[2]);
@@ -59,7 +59,7 @@
 
 // let userName = [["Sanket", 200], ["Rajbhar", 400], ["my instagram", 300]]
 // userName.push("hello")    // clg karne pe end me hello laga dega
-// userName.pop()  // last se delete kar dega jitna value denge utna delete kar dega
+// userName.pop(2)  // last se delete kar dega jitna value denge utna delete kar dega
 // userName.unshift("hello")  // strat me hello add karta hai
 // userName.shift()  // last se delete karta hai
 // console.log(userName);
